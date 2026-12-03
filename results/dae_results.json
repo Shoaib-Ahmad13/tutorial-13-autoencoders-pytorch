@@ -1,0 +1,82 @@
+{
+  "parameters": 74497,
+  "test_noise_factor": 0.5,
+  "noisy_input": {
+    "mse": 0.11555355787277222,
+    "psnr": 9.382339477539062,
+    "ssim": 0.2113334834575653
+  },
+  "classifier_accuracy": {
+    "clean": 0.9882000088691711,
+    "noisy": 0.4652999937534332,
+    "dae_handout": 0.9610000252723694,
+    "dae_fresh_noise": 0.9599000215530396
+  },
+  "dae_handout": {
+    "mse": 0.011055723764002323,
+    "psnr": 19.896032333374023,
+    "ssim": 0.890058159828186,
+    "final_train_loss": 0.09695196216973391,
+    "final_val_loss": 0.09760979562997818,
+    "mean_epoch_time_s": 41.0905016386
+  },
+  "dae_fresh_noise": {
+    "mse": 0.010813714936375618,
+    "psnr": 20.000354766845703,
+    "ssim": 0.894787073135376,
+    "final_train_loss": 0.0964741187041456,
+    "final_val_loss": 0.09667956084012985,
+    "mean_epoch_time_s": 41.50130777400001
+  },
+  "noise_levels": [
+    {
+      "noise_factor": 0.1,
+      "noisy_psnr": 22.664939880371094,
+      "denoised_psnr": 23.702966690063477,
+      "noisy_acc": 0.9873999953269958,
+      "denoised_acc": 0.9757999777793884
+    },
+    {
+      "noise_factor": 0.3,
+      "noisy_psnr": 13.327662467956543,
+      "denoised_psnr": 22.408309936523438,
+      "noisy_acc": 0.932200014591217,
+      "denoised_acc": 0.9746000170707703
+    },
+    {
+      "noise_factor": 0.5,
+      "noisy_psnr": 9.38136100769043,
+      "denoised_psnr": 19.977359771728516,
+      "noisy_acc": 0.46480000019073486,
+      "denoised_acc": 0.9650999903678894
+    },
+    {
+      "noise_factor": 0.7,
+      "noisy_psnr": 7.424180507659912,
+      "denoised_psnr": 17.072425842285156,
+      "noisy_acc": 0.24009999632835388,
+      "denoised_acc": 0.9104999899864197
+    },
+    {
+      "noise_factor": 0.9,
+      "noisy_psnr": 6.350308418273926,
+      "denoised_psnr": 14.61453914642334,
+      "noisy_acc": 0.18209999799728394,
+      "denoised_acc": 0.753600001335144
+    }
+  ],
+  "salt_and_pepper_0.2": {
+    "noisy": {
+      "mse": 0.0961853638291359,
+      "psnr": 10.194165229797363,
+      "ssim": 0.28411346673965454
+    },
+    "denoised": {
+      "mse": 0.0079949414357543,
+      "psnr": 21.37196159362793,
+      "ssim": 0.9249232411384583
+    },
+    "noisy_acc": 0.6571999788284302,
+    "denoised_acc": 0.9685999751091003
+  }
+}

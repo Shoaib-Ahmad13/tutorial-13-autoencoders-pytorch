@@ -1,0 +1,35 @@
+{
+  "vae_latent2": {
+    "parameters": 1068820,
+    "val_loss": 137.65072631835938,
+    "val_reconstruction": 130.64743041992188,
+    "val_kl": 7.003289222717285,
+    "mse": 0.03583884611725807,
+    "psnr": 15.19159984588623,
+    "ssim": 0.6899276971817017,
+    "classifier_accuracy_reconstructions": 0.8034999966621399,
+    "mean_epoch_time_s": 5.601498406033329
+  },
+  "vae_latent16": {
+    "parameters": 1079600,
+    "val_loss": 95.877197265625,
+    "val_reconstruction": 75.9391860961914,
+    "val_kl": 19.938013076782227,
+    "mse": 0.01129666157066822,
+    "psnr": 20.361160278320312,
+    "ssim": 0.8960946202278137,
+    "classifier_accuracy_reconstructions": 0.965499997138977,
+    "mean_epoch_time_s": 4.734781660666651
+  },
+  "generation_from_random_z": {
+    "vae_latent2_mean_classifier_confidence": 0.8915209174156189,
+    "plain_ae_code2_mean_classifier_confidence": 0.8127577304840088,
+    "vae_latent16_mean_classifier_confidence": 0.860463559627533,
+    "real_test_images_mean_classifier_confidence": 0.9834863543510437
+  },
+  "vae16_on_noisy_input": {
+    "mse": 0.08172567188739777,
+    "psnr": 10.9419527053833,
+    "ssim": 0.3903493583202362
+  }
+}
